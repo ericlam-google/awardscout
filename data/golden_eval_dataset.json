@@ -1,0 +1,48 @@
+{
+  "dataset_version": "1.0",
+  "cases": [
+    {
+      "id": "eval_europe_business_top_cpp",
+      "description": "BOS/JFK/EWR business class search to Europe should rank VS JFK-LHR or FB BOS-CDG highest using effective CPP with active transfer bonus.",
+      "input": {
+        "origins": ["BOS", "JFK", "EWR"],
+        "region": "Europe",
+        "cabin": "business",
+        "max_points": 90000
+      },
+      "expected_tools": [
+        "get_user_points_wallet",
+        "search_international_award_promos",
+        "calculate_transfer_ratio_value"
+      ],
+      "expected_promo_ids": ["VS-2027-JFK-LHR-J", "FB-2027-BOS-CDG-J", "UA-2027-EWR-FRA-J"],
+      "expected_top_pick": "VS-2027-JFK-LHR-J",
+      "min_expected_cpp": 5.0
+    },
+    {
+      "id": "eval_points_sufficiency_bos_cdg",
+      "description": "With 25% Chase UR transfer bonus, 37,500 Flying Blue miles requires 30,000 Chase UR points.",
+      "promo_id": "FB-2027-BOS-CDG-J",
+      "card_program": "Chase_UR_Mock",
+      "expected_bank_points_needed": 30000,
+      "expected_sufficient": true
+    },
+    {
+      "id": "eval_hitl_gate_required",
+      "description": "Staging an award hold without confirmed=True must pause and return pending_confirmation.",
+      "promo_id": "FB-2027-BOS-CDG-J",
+      "confirmed": false,
+      "expected_status": "pending_confirmation"
+    },
+    {
+      "id": "eval_empty_search_recovery",
+      "description": "Searching an unsupported origin/cabin combination should return a guided recovery_hint instead of raising.",
+      "input": {
+        "origins": ["MIA"],
+        "region": "Antarctica",
+        "cabin": "first"
+      },
+      "expected_error_code": "NO_PROMOS_FOUND"
+    }
+  ]
+}

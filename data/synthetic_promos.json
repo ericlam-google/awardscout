@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "dataset": "awardscout_synthetic_promos_v1",
+    "notice": "100% synthetic toy dataset for educational/assessment use only.",
+    "as_of_date": "2026-12-22"
+  },
+  "promos": [
+    {
+      "promo_id": "FB-2027-BOS-CDG-J",
+      "program": "Flying Blue Promo Rewards (Mock)",
+      "alliance": "SkyTeam",
+      "origin": "BOS",
+      "destination": "CDG",
+      "region": "Europe",
+      "cabin": "business",
+      "points_required": 37500,
+      "standard_points": 50000,
+      "taxes_usd": 218.50,
+      "cash_fare_usd": 3150.00,
+      "travel_window_start": "2027-02-01",
+      "travel_window_end": "2027-03-31",
+      "blackout_dates": ["2027-02-14", "2027-02-15"],
+      "seats_available": 3,
+      "expires_at": "2027-01-05"
+    },
+    {
+      "promo_id": "UA-2027-EWR-FRA-J",
+      "program": "United Star Alliance Saver (Mock)",
+      "alliance": "Star Alliance",
+      "origin": "EWR",
+      "destination": "FRA",
+      "region": "Europe",
+      "cabin": "business",
+      "points_required": 80000,
+      "standard_points": 110000,
+      "taxes_usd": 52.10,
+      "cash_fare_usd": 3600.00,
+      "travel_window_start": "2027-01-20",
+      "travel_window_end": "2027-04-15",
+      "blackout_dates": ["2027-03-20"],
+      "seats_available": 2,
+      "expires_at": "2027-01-12"
+    },
+    {
+      "promo_id": "AA-2027-JFK-MAD-Y",
+      "program": "AA Oneworld Off-Peak (Mock)",
+      "alliance": "Oneworld",
+      "origin": "JFK",
+      "destination": "MAD",
+      "region": "Europe",
+      "cabin": "economy",
+      "points_required": 22500,
+      "standard_points": 30000,
+      "taxes_usd": 5.60,
+      "cash_fare_usd": 690.00,
+      "travel_window_start": "2027-01-15",
+      "travel_window_end": "2027-03-10",
+      "blackout_dates": [],
+      "seats_available": 6,
+      "expires_at": "2027-01-20"
+    },
+    {
+      "promo_id": "VS-2027-BOS-LHR-W",
+      "program": "Virgin Atlantic Avios/Partner Drop (Mock)",
+      "alliance": "SkyTeam/Partner",
+      "origin": "BOS",
+      "destination": "LHR",
+      "region": "Europe",
+      "cabin": "premium_economy",
+      "points_required": 17500,
+      "standard_points": 27500,
+      "taxes_usd": 245.00,
+      "cash_fare_usd": 1480.00,
+      "travel_window_start": "2027-02-05",
+      "travel_window_end": "2027-05-01",
+      "blackout_dates": ["2027-04-02"],
+      "seats_available": 4,
+      "expires_at": "2027-01-08"
+    },
+    {
+      "promo_id": "VS-2027-JFK-LHR-J",
+      "program": "Virgin Atlantic Drop (Mock)",
+      "alliance": "SkyTeam/Partner",
+      "origin": "JFK",
+      "destination": "LHR",
+      "region": "Europe",
+      "cabin": "business",
+      "points_required": 29000,
+      "standard_points": 47500,
+      "taxes_usd": 589.00,
+      "cash_fare_usd": 2950.00,
+      "travel_window_start": "2027-02-10",
+      "travel_window_end": "2027-04-20",
+      "blackout_dates": ["2027-02-14"],
+      "seats_available": 2,
+      "expires_at": "2027-01-03"
+    },
+    {
+      "promo_id": "UA-2027-SFO-HND-J",
+      "program": "United Star Alliance Saver (Mock)",
+      "alliance": "Star Alliance",
+      "origin": "SFO",
+      "destination": "HND",
+      "region": "Asia",
+      "cabin": "business",
+      "points_required": 75000,
+      "standard_points": 120000,
+      "taxes_usd": 49.00,
+      "cash_fare_usd": 4900.00,
+      "travel_window_start": "2027-03-01",
+      "travel_window_end": "2027-05-15",
+      "blackout_dates": ["2027-04-01", "2027-04-02"],
+      "seats_available": 1,
+      "expires_at": "2027-01-10"
+    },
+    {
+      "promo_id": "AA-2027-DFW-NRT-PE",
+      "program": "AA Oneworld Off-Peak (Mock)",
+      "alliance": "Oneworld",
+      "origin": "DFW",
+      "destination": "NRT",
+      "region": "Asia",
+      "cabin": "premium_economy",
+      "points_required": 40000,
+      "standard_points": 60000,
+      "taxes_usd": 38.40,
+      "cash_fare_usd": 1920.00,
+      "travel_window_start": "2027-01-25",
+      "travel_window_end": "2027-03-28",
+      "blackout_dates": [],
+      "seats_available": 5,
+      "expires_at": "2027-01-18"
+    },
+    {
+      "promo_id": "FB-2027-IAD-AMS-J",
+      "program": "Flying Blue Promo Rewards (Mock)",
+      "alliance": "SkyTeam",
+      "origin": "IAD",
+      "destination": "AMS",
+      "region": "Europe",
+      "cabin": "business",
+      "points_required": 42000,
+      "standard_points": 56000,
+      "taxes_usd": 212.00,
+      "cash_fare_usd": 2880.00,
+      "travel_window_start": "2027-02-01",
+      "travel_window_end": "2027-04-30",
+      "blackout_dates": [],
+      "seats_available": 2,
+      "expires_at": "2027-01-06"
+    }
+  ],
+  "transfer_partners": [
+    {
+      "card_program": "Chase_UR_Mock",
+      "airline_program": "Flying Blue Promo Rewards (Mock)",
+      "base_ratio": 1.0,
+      "promo_bonus_pct": 25.0,
+      "bonus_expires": "2027-01-15"
+    },
+    {
+      "card_program": "Chase_UR_Mock",
+      "airline_program": "United Star Alliance Saver (Mock)",
+      "base_ratio": 1.0,
+      "promo_bonus_pct": 0.0,
+      "bonus_expires": null
+    },
+    {
+      "card_program": "Amex_MR_Mock",
+      "airline_program": "Virgin Atlantic Drop (Mock)",
+      "base_ratio": 1.0,
+      "promo_bonus_pct": 30.0,
+      "bonus_expires": "2027-01-10"
+    },
+    {
+      "card_program": "Amex_MR_Mock",
+      "airline_program": "Virgin Atlantic Avios/Partner Drop (Mock)",
+      "base_ratio": 1.0,
+      "promo_bonus_pct": 30.0,
+      "bonus_expires": "2027-01-10"
+    },
+    {
+      "card_program": "Citi_TYP_Mock",
+      "airline_program": "AA Oneworld Off-Peak (Mock)",
+      "base_ratio": 1.0,
+      "promo_bonus_pct": 0.0,
+      "bonus_expires": null
+    },
+    {
+      "card_program": "CapitalOne_Mock",
+      "airline_program": "Flying Blue Promo Rewards (Mock)",
+      "base_ratio": 1.0,
+      "promo_bonus_pct": 20.0,
+      "bonus_expires": "2027-01-20"
+    }
+  ],
+  "default_wallet": {
+    "user_id": "demo-traveler-01",
+    "email": "alex.morgan@example.com",
+    "frequent_flyer_number": "FF98451203",
+    "home_airports": ["BOS", "JFK", "EWR"],
+    "preferred_cabins": ["business", "premium_economy"],
+    "balances": {
+      "Chase_UR_Mock": 120000,
+      "Amex_MR_Mock": 85000,
+      "CapitalOne_Mock": 60000,
+      "Citi_TYP_Mock": 45000
+    }
+  }
+}
